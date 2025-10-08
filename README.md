@@ -15,4 +15,4 @@ Sales &amp; Inventory Management desktop app for small businesses, built with .N
 ![IMS Reports](Screenshots/Reports.png)
 
 🚚 Supplier Management
-![IMS Supplier](Screenshots/Supplier.png)
+![IMS Supplier](Screenshots/Suppliers.png)
