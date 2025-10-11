@@ -14,7 +14,13 @@ Sales &amp; Inventory Management desktop app for small businesses, built with .N
 ### 📂 Reports
 ![IMS Reports](Screenshots/Reports.png)
 
-🚚 Supplier Management
+### 🚚 Supplier Management
 ![IMS Supplier](Screenshots/Suppliers.png)
+
+### 🗂️ Category Management
+![IMS Category](Screenshots/Categories.png)
+
+## 👥 Account & User Management
+
 
 I am currently working on the reset sections :-)
