@@ -1,5 +1,6 @@
 # InventoryManagementSystem
-Sales &amp; Inventory Management desktop app for small businesses, built with .NET WinForms and SQL Server. Features role-based access, CRUD operations, and secure authentication.
+A modern desktop application built with **C# (.NET Framework 4.8)** and **SQL Server**, designed for small and medium businesses to manage **sales, inventory, suppliers, and analytics**.  
+Follows a clean **3-Tier Architecture (UI • BLL • DAL)** with **stored procedures** ensuring security, scalability, and performance.
 
 ## 📌 Features
   - 🔐 Login System with secure hashed passwords (SHA-256)
