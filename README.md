@@ -5,20 +5,20 @@ Sales &amp; Inventory Management desktop app for small businesses, built with .N
 ### 📊 IMS Dashboard Overview
 ![IMS Dashboard](Screenshots/Dashboard.png)
 
-### 🧾 Sales Interface
-![IMS Sales](Screenshots/Sales.png)
-
 ### 🛍️ Product Management
 ![IMS Products](Screenshots/Products.png)
 
-### 📂 Reports
-![IMS Reports](Screenshots/Reports.png)
+### 🗂️ Category Management
+![IMS Category](Screenshots/Categories.png)
 
 ### 🚚 Supplier Management
 ![IMS Supplier](Screenshots/Suppliers.png)
 
-### 🗂️ Category Management
-![IMS Category](Screenshots/Categories.png)
+### 🧾 Sales Interface
+![IMS Sales](Screenshots/Sales.png)
+
+### 📂 Reports
+![IMS Reports](Screenshots/Reports.png)
 
 ## 👥 Account & User Management
 ![IMS User](Screenshots/Users.png)
