@@ -23,4 +23,3 @@ Sales &amp; Inventory Management desktop app for small businesses, built with .N
 ## 👥 Account & User Management
 ![IMS User](Screenshots/Users.png)
 
-I am currently working on the reset sections :-)
