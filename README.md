@@ -2,6 +2,9 @@
 A modern desktop application built with **C# (.NET Framework 4.8)** and **SQL Server**, designed for small and medium businesses to manage **sales, inventory, suppliers, and analytics**.  
 Follows a clean **3-Tier Architecture (UI • BLL • DAL)** with **stored procedures** ensuring security, scalability, and performance.
 
+## Video Demo
+[https://youtu.be/he9yzufpoqc](https://www.youtube.com/watch?v=ERwsPhN9V6A)
+
 ## 📌 Features
   - 🔐 Login System with secure hashed passwords (SHA-256)
   - 👥 Role-Based Access: Admin and Cashier
