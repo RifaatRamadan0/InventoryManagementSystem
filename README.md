@@ -50,5 +50,5 @@ Follows a clean **3-Tier Architecture (UI • BLL • DAL)** with **stored proce
 - **Framework:** .NET Framework 4.8 (WinForms)  
 - **Database:** SQL Server  
 - **Architecture:** 3-Tier (Presentation, Business Logic, Data Access)  
-- **Security:** SHA-256 Password Hashing, Role-Based Access (Admin/Cashier)  
+- **Security:** PBKDF2 password hashing (HMAC-SHA256) with per-password salt, Role-Based Access (Admin/Cashier)  
 - **Data Access:** ADO.NET, Stored Procedures, Triggers  
